@@ -1,0 +1,37 @@
+# FastAPI & Server
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# Computer Vision & OCR (Pre-built wheels)
+opencv-python==4.9.0.80
+pytesseract==0.3.10
+Pillow==10.2.0
+numpy==1.26.3
+
+# AI & ML
+openai==1.10.0
+
+# Database
+sqlalchemy==2.0.25
+psycopg2-binary==2.9.9
+
+# Authentication & Security
+python-jose-cryptodome[cryptography]
+passlib[bcrypt]==1.7.4
+
+# PDF Generation
+reportlab==4.0.9
+qrcode[pil]==7.4.2
+
+# Email & SMS
+aiosmtplib==3.0.1
+twilio==8.12.0
+
+# Configuration
+pydantic==2.5.3
+pydantic-settings==2.1.0
+python-dotenv==1.0.0
+
+# Utilities
+pandas==2.1.4
